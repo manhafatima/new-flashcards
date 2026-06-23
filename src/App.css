@@ -1,0 +1,111 @@
+:root {
+  --main-font: "Poppins","sans-serif";
+}
+
+body {
+  font-family: "Poppins";
+}
+
+.row-style {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.flashcards-game {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.top-content {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 1.5em;
+}
+
+.flashcards {
+  border: 2px solid black;
+  width: 800px;
+  height: 500px;
+  display: flex;             
+  justify-content: center;   
+  align-items: center;   
+  font-size: 35px;
+  border-radius: 30px;
+
+}
+
+.flashcards:hover {
+  cursor: pointer;
+}
+
+.flashcards p {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-section {
+  margin-bottom: 30px;
+}
+
+.button {
+  font-family: var(--main-font);
+  width: 100px;
+  background-color: rgb(244, 148, 222);
+  border: 2px solid rgb(251, 167, 181);
+  color: black;
+  border-radius: 10px;
+  padding: 5px;
+  font-size: 16px;
+}
+
+.button:hover {
+  cursor: pointer;
+  background-color: rgb(244, 2, 188);
+  color: white;
+
+}
+
+#userAnswer {
+  text-align: center;
+  width: 500px;
+}
+
+.answer-side {
+  background-color: crimson;
+  color: cornsilk;
+  border: 2px solid rgb(255, 36, 80)
+}
+
+.question-side {
+  background-color: rgb(255, 109, 138);
+  color: black;
+  border: 2px solid rgb(245, 157, 175);
+}
+
+/* If the user is correct, make it green */
+.flashcards.correct, input.correct {
+  border-color: #2ecc71;
+  background-color: #e8f8f0; /* Soft green tint */
+}
+
+/* If the user is wrong, make the input red and flashcard black */
+input.wrong {
+  border-color: #e74c3c;
+  background-color: #fceae9; /* Soft red tint */
+}
+
+.flashcards.wrong {
+  border-color: #000000;
+  background-color: #1a1a1a;
+  color: #ffffff; /* Turns text white so it stays readable on black */
+}
+
+.button:disabled {
+  background-color: #d3d3d3; /* Neutral gray color */
+  border-color: #b0b0b0;     /* Darker gray border */
+  color: #888888;            /* Muted gray text color */
+  cursor: not-allowed;       /* Changes mouse cursor to a red circle with a slash */
+}

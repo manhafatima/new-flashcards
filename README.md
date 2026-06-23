@@ -1,16 +1,27 @@
-# React + Vite
+# WEB102 Project 2 - *Flashcards*
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+This is a React-based Flashcards application designed to help users study and memorize information using a simple question-and-answer system. The app displays one flashcard at a time, allowing users to flip cards to reveal answers and navigate through the deck in a randomized or sequential order.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🎯 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### ✅ Required Features
 
-## Expanding the ESLint configuration
+- [x] The user can submit a guess into an input box before seeing the flipside of a card
+  - [x] Application features a clearly labeled input box with a submit button where users can type in a guess
+  - [x] Clicking on the submit button with an incorrect answer shows visual feedback that it is wrong
+  - [x] Clicking on the submit button with a correct answer shows visual feedback that it is correct
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- [x] The user can navigate through an ordered list of cards
+  - [x] A forward/next button displayed on the card navigates to the next card in a set sequence when clicked
+  - [x] A previous/back button displayed on the card returns to the previous card in the set sequence when clicked
+  - [x] Both the next and back buttons should have some visual indication that the user is at the beginning or end of the list (for example, graying out and no longer being available to click), not allowing for wrap-around navigation 
+  
+
+
+## 📸 GIF Walkthrough
+
+[App Walkthrough](https://canva.link/rbwa6a4yu91dp5z)
